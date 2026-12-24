@@ -33,16 +33,20 @@ int main() {
 
     // pattern questions
 
-        //  for(int x=1; x<=4; x++)
-        //  {
-        //     for(int y=1; y<=6; y++)
+        //   int m,n,x,y;
+        //   cin>>m>>n;
+        //    for(x=1; x<=m; x++)
+        //    {
+        //     for(y=1; y<=n-x; y++)
+        //     {
+        //         cout<<" ";
+        //     }
+        //     for(y=1; y<=x; y++)
         //     {
         //         cout<<"*";
         //     }
         //     cout<<endl;
-        //  }
-
-
+        //    }
 
         // int x, y, z=1;
         // for(x=1; x<=4; x++)
@@ -73,7 +77,7 @@ int main() {
         //     }
         //     for(y=1; y<=(6-x); y++)
         //     {
-        //         cout<<"* ";
+        //         cout<<"*";
         //     }
             
         //     cout<<endl;
@@ -188,25 +192,85 @@ int main() {
             
         // }
 
-         int x, y;
-        for (x=1; x<=5; x++)
+        //  int x, y;
+        // for (x=1; x<=5; x++)
+        // {
+        //     for(y=1; y<=5-x; y++)
+        //     {
+        //         cout<<" ";
+        //     }
+        //       for(y=x; y>=1; y--)
+        //       {
+        //         cout<<y;
+        //       }
+        //       for(y=2; y<=x; y++)
+        //       {
+        //           cout<<y;
+        //       }
+        //       cout<<endl;
+            
+        // }
+
+
+
+        //  char gender;
+        // int x;
+        // cout<<"Enter Gender (M/F);";
+        // cin>>gender;
+        //  cout<<"Enter Your Age;";
+        //     cin>>x;
+
+        // if(gender=='m' || gender=='M')
+        // {
+           
+        //     if(x>=21)
+        //     {
+        //         cout<<"you are eligible for marriage";
+        //     }
+        //     else
+        //         {
+        //             cout<<"you are not eligible for marriage";
+                    
+        //         }
+        //     }
+             
+        //     else if(gender=='f' || gender=='F')
+        //     {
+                 
+        //         if(x>=18)
+        //         {
+        //             cout<<"you are eligible for marriage ";
+        //         }
+        //         else
+        //         {
+        //             cout<<"you are not eligible for marriage ";
+
+        //         }
+        //     }
+             
+
+        // int x;
+
+        // for(int i=1; i<=5; i++)
+        // {
+        //     for(int j=1; j<=i; j++)
+        //     {
+        //         cout<<" ";
+        //     }
+        //     cout<<endl;
+        // }
+
+        for(int i=1; i<=5; i++)\
         {
-            for(y=1; y<=5-x; y++)
+            for(int j=1; j<=5-i; j++)
             {
                 cout<<" ";
             }
-              for(y=x; y>=1; y--)
-              {
-                cout<<y;
-              }
-              for(y=2; y<=x; y++)
-              {
-                  cout<<y;
-              }
-              cout<<endl;
-            
+            for(int k=1; k<=i; k++)
+            {
+                cout<<"@";
+            }
+            cout<<endl;
         }
-
-
     return 0;
-}
+        }
